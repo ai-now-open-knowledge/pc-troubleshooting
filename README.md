@@ -1,3 +1,7 @@
+<!-- AI-NOW-BRAND:START -->
+<p align="center"><img src="assets/logo.png" width="160" alt="pc-troubleshooting logo"></p>
+<!-- AI-NOW-BRAND:END -->
+
 # Personal Computer Troubleshooting Knowledge Base
 
 50 English troubleshooting articles for local AI, technicians and learners. AI-generated introductory drafts; not expert-reviewed or hardware-tested. Reference portals have not been checked individually.
